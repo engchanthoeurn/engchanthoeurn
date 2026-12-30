@@ -4,11 +4,11 @@ I am a passionate **Full-Stack Developer** dedicated to building localized digit
 
 ខ្ញុំបាទជាអ្នកអភិវឌ្ឍន៍កម្មវិធី **Full-Stack Developer** ដែលមានចំណូលចិត្ត និងការប្តេជ្ញាចិត្តខ្ពស់ក្នុងការបង្កើតដំណោះស្រាយបច្ចេកវិទ្យាឌីជីថលជាភាសាខ្មែរ ដើម្បីជួយសម្រួលដល់ការងារប្រចាំថ្ងៃរបស់សហគមន៍ ស្ថាប័នអប់រំ អាជីវកម្ម និងវត្តអារាមនានានៅកម្ពុជា។
 
-- 🔭 I’m currently working on **[SMS-Attendance](https://github.com/venengchanthoeurn-a11y/SMS-Attendance)**, **[VVotel](https://github.com/venengchanthoeurn-a11y/VVotel)**, **[KDLMS](https://github.com/venengchanthoeurn-a11y/KDLMS)**, **[V-thoeurn Quick Format](https://github.com/venengchanthoeurn-a11y/vthoeurn-quick-format)**, and **[Wat Indakhilaram Thmor Koul Management System](https://github.com/venengchanthoeurn-a11y/wat-indakhilaram-thmor-koul)**
+- 🔭 I’m currently working on **[SMS-Attendance](https://github.com/engchanthoeurn/SMS-Attendance)**, **[VVotel](https://github.com/engchanthoeurn/VVotel)**, **[KDLMS](https://github.com/engchanthoeurn/KDLMS)**, **[V-thoeurn Quick Format](https://github.com/engchanthoeurn/vthoeurn-quick-format)**, and **[Wat Indakhilaram Thmor Koul Management System](https://github.com/engchanthoeurn/wat-indakhilaram-thmor-koul)**
 - 🌱 I’m currently learning **PWA (Progressive Web Apps)**, **AI Agent Integration**, and **Web Security**
 - 💬 Ask me about **PHP**, **MySQL**, **JavaScript (ES6+)**, **TypeScript**, and **Khmer Lunar Calendar algorithms**
 - 📫 How to reach me **ven.engchanthoeurn@gmail.com**
-- ⚡ Fun fact **I worked with [momentkh](https://github.com/venengchanthoeurn-a11y/Ven_thoeurn_TH/tree/main/momentkh) to handle Khmer Lunar calendar calculations in JavaScript**
+- ⚡ Fun fact **I worked with [momentkh](https://github.com/engchanthoeurn/Ven_thoeurn_TH/tree/main/momentkh) to handle Khmer Lunar calendar calculations in JavaScript**
 
 ---
 
@@ -16,11 +16,11 @@ I am a passionate **Full-Stack Developer** dedicated to building localized digit
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **📱 [SMS-Attendance](https://github.com/venengchanthoeurn-a11y/SMS-Attendance)** | Student Management, Smart QR + GPS Geofencing Attendance & MoEYS Score Linkage System *(ប្រព័ន្ធគ្រប់គ្រងវត្តមានសិស្ស QR+GPS និងពិន្ទុតាមស្តង់ដារក្រសួងអប់រំ)* | HTML, CSS, JS, PWA, Vercel | [GitHub](https://github.com/venengchanthoeurn-a11y/SMS-Attendance) · [Live Demo](https://sms-attendance-vert.vercel.app) |
-| **🏨 [VVotel Kampong Cham](https://github.com/venengchanthoeurn-a11y/VVotel)** | Luxury Riverside Resort Official Website & PWA on the Mekong River with 16 languages, multi-room booking engine & destination guide *(វេបសាយ និង PWA សណ្ឋាគារ VVotel កំពង់ចាម)* | TypeScript, Next.js, PWA | [GitHub](https://github.com/venengchanthoeurn-a11y/VVotel) |
-| **📚 [KDLMS](https://github.com/venengchanthoeurn-a11y/KDLMS)** | Khmer Digital Library Management System — full-stack digital library PWA for Cambodian schools & institutions *(បណ្ណាល័យឌីជីថលខ្មែរ)* | PHP, MySQL, Bootstrap, PWA | [GitHub](https://github.com/venengchanthoeurn-a11y/KDLMS) |
-| **⚡ [V-thoeurn Quick Format](https://github.com/venengchanthoeurn-a11y/vthoeurn-quick-format)** | Microsoft Word Add-in & Auto-Update / MacBook Office.js Hosting for fast Khmer & document formatting *(កម្មវិធីជំនួយរៀបចំឯកសារ Word សម្រាប់ Windows & macOS)* | JavaScript, Office.js, HTML | [GitHub](https://github.com/venengchanthoeurn-a11y/vthoeurn-quick-format) |
-| **🛕 [Wat Indakhilaram Thmor Koul](https://github.com/venengchanthoeurn-a11y/wat-indakhilaram-thmor-koul)** | Wat Management System — monk directory, kuti & attendance management for Wat Indakhilaram Thmor Koul *(ប្រព័ន្ធគ្រប់គ្រងវត្តឥន្ទខិលារាមថ្មគោល)* | PHP, MySQL, JavaScript | [GitHub](https://github.com/venengchanthoeurn-a11y/wat-indakhilaram-thmor-koul) |
+| **📱 [SMS-Attendance](https://github.com/engchanthoeurn/SMS-Attendance)** | Student Management, Smart QR + GPS Geofencing Attendance & MoEYS Score Linkage System *(ប្រព័ន្ធគ្រប់គ្រងវត្តមានសិស្ស QR+GPS និងពិន្ទុតាមស្តង់ដារក្រសួងអប់រំ)* | HTML, CSS, JS, PWA, Vercel | [GitHub](https://github.com/engchanthoeurn/SMS-Attendance) · [Live Demo](https://sms-attendance-vert.vercel.app) |
+| **🏨 [VVotel Kampong Cham](https://github.com/engchanthoeurn/VVotel)** | Luxury Riverside Resort Official Website & PWA on the Mekong River with 16 languages, multi-room booking engine & destination guide *(វេបសាយ និង PWA សណ្ឋាគារ VVotel កំពង់ចាម)* | TypeScript, Next.js, PWA | [GitHub](https://github.com/engchanthoeurn/VVotel) |
+| **📚 [KDLMS](https://github.com/engchanthoeurn/KDLMS)** | Khmer Digital Library Management System — full-stack digital library PWA for Cambodian schools & institutions *(បណ្ណាល័យឌីជីថលខ្មែរ)* | PHP, MySQL, Bootstrap, PWA | [GitHub](https://github.com/engchanthoeurn/KDLMS) |
+| **⚡ [V-thoeurn Quick Format](https://github.com/engchanthoeurn/vthoeurn-quick-format)** | Microsoft Word Add-in & Auto-Update / MacBook Office.js Hosting for fast Khmer & document formatting *(កម្មវិធីជំនួយរៀបចំឯកសារ Word សម្រាប់ Windows & macOS)* | JavaScript, Office.js, HTML | [GitHub](https://github.com/engchanthoeurn/vthoeurn-quick-format) |
+| **🛕 [Wat Indakhilaram Thmor Koul](https://github.com/engchanthoeurn/wat-indakhilaram-thmor-koul)** | Wat Management System — monk directory, kuti & attendance management for Wat Indakhilaram Thmor Koul *(ប្រព័ន្ធគ្រប់គ្រងវត្តឥន្ទខិលារាមថ្មគោល)* | PHP, MySQL, JavaScript | [GitHub](https://github.com/engchanthoeurn/wat-indakhilaram-thmor-koul) |
 
 ---
 
@@ -28,7 +28,7 @@ I am a passionate **Full-Stack Developer** dedicated to building localized digit
 <p align="left">
   <a href="mailto:ven.engchanthoeurn@gmail.com"><img src="https://img.shields.io/badge/Email-ven.engchanthoeurn%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://youtube.com/@VengChanthoeurn-he3ny" target="_blank"><img src="https://img.shields.io/badge/YouTube-Veng_Chanthoeurn-red?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://github.com/venengchanthoeurn-a11y"><img src="https://img.shields.io/badge/GitHub-venengchanthoeurn--a11y-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/engchanthoeurn"><img src="https://img.shields.io/badge/GitHub-engchanthoeurn-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ### 🛠️ Tech Stack:
@@ -52,9 +52,9 @@ I am a passionate **Full-Stack Developer** dedicated to building localized digit
 
 ### 📊 GitHub Stats:
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=venengchanthoeurn-a11y&show_icons=true&theme=tokyonight&count_private=true" alt="ENG CHANTHOEURN's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=engchanthoeurn&show_icons=true&theme=tokyonight&count_private=true" alt="ENG CHANTHOEURN's GitHub Stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venengchanthoeurn-a11y&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=engchanthoeurn&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
